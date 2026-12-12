@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "build.sh"
-hash = "bedfc953fce3fcb68d9cea414f58e6daf4167eddf695b2b8c75b7c508c6c94c2"
-
-[[files]]
 file = "mods/alexs-caves.pw.toml"
 hash = "6f864eef65f9a38f57eb0cc6fc71469b36ea70444a10c3e27502d617c5eaf917"
 metafile = true
