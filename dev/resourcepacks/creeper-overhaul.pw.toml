@@ -1,0 +1,13 @@
+name = "Creeper Overhaul"
+filename = "Creeper Overhaul RP [V1.2.4].zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7fe50041fdb7329dc00121cc4e732410dd4ab92e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7634947
+project-id = 570655
