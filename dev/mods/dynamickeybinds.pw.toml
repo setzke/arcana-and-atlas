@@ -1,13 +1,13 @@
 name = "DynamicKeybinds"
-filename = "dynamickeybinds-forge-1.20.1-0.1.3.2.jar"
+filename = "dynamickeybinds-forge-1.20.1-0.1.3.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cD0Pm8om/versions/G2SmbQbf/dynamickeybinds-forge-1.20.1-0.1.3.2.jar"
+url = "https://cdn.modrinth.com/data/cD0Pm8om/versions/U2CI7OIJ/dynamickeybinds-forge-1.20.1-0.1.3.3.jar"
 hash-format = "sha512"
-hash = "001f6dfb2048a4eff0ec61f71bb403bfd62f2dc0117d7690ae103c989726f8f73b39d1dafd06fbfc078ca4e62d785725d9d692e6a9105578be8b066f077c1745"
+hash = "4ad4cf0f4f3700bfffb27679b6b7aad24e6f8770f08cd0b6b58e6b864dcc2c476dcaa10f0c304e3e31e6f13731499e6f2a606cf979c1c5bf7b4dca729bad674a"
 
 [update]
 [update.modrinth]
 mod-id = "cD0Pm8om"
-version = "G2SmbQbf"
+version = "U2CI7OIJ"

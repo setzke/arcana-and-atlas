@@ -1,0 +1,13 @@
+name = "Via Romana: Infrastructure-Driven Fast Travel"
+filename = "via_romana-2.2.3+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FVToiKwr/versions/vIdX4XS9/via_romana-2.2.3%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "fe495c54efd40c09ebda10a889f7c677cc367f4330576e658e1a0993f68e94f3a2ffd9771e06a8d55373b08728dc87a3bb98a57318dea5513c8ef7f32a904ab9"
+
+[update]
+[update.modrinth]
+mod-id = "FVToiKwr"
+version = "vIdX4XS9"

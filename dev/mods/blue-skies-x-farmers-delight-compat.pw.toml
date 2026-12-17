@@ -1,0 +1,13 @@
+name = "Blue Skies x Farmer's Delight compat"
+filename = "bsfdcompat-0.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4d4a42edc4c95896882ac079bde49fdec0b93476"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10282273
+project-id = 1825803

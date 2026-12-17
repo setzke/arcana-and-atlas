@@ -1,0 +1,13 @@
+name = "Mekanism: Weapons"
+filename = "MekanismWeapons-1.20.1-4.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XpoGu4hu/versions/7Riz7lqf/MekanismWeapons-1.20.1-4.2.1.jar"
+hash-format = "sha512"
+hash = "63623d897f77aeac910ed3f9395c3da834392f057972b3e53a554d8d476ea5073a7e6dc1e6ed191153b95573f34d9925bd10e25016e005fb21b24097f30c7097"
+
+[update]
+[update.modrinth]
+mod-id = "XpoGu4hu"
+version = "7Riz7lqf"

@@ -1,0 +1,13 @@
+name = "No Structure Overlap"
+filename = "nostructureoverlap v1.0 Forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9ZMssTfl/versions/HGVnnLCI/nostructureoverlap%20v1.0%20Forge.jar"
+hash-format = "sha512"
+hash = "1df905b9019e51e8f3c1d885ec375fe6b53a392810bf03cc5927dea03642a9a299d96aa449c406e87932e3735e6df721ef8f13336e06cefe58dc81f9f32949e2"
+
+[update]
+[update.modrinth]
+mod-id = "9ZMssTfl"
+version = "HGVnnLCI"

@@ -7,7 +7,7 @@ Short description of the modpack goes here.
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.0.0-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.0-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/arcana-and-atlas/zips/main/arcana-and-atlas-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/arcana-and-atlas/zips/dev/arcana-and-atlas-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/arcana-and-atlas/zips/main/arcana-and-atlas-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/arcana-and-atlas/zips/dev/arcana-and-atlas-dev-CurseForge.zip) |
@@ -15,12 +15,14 @@ Short description of the modpack goes here.
 
 ## Changelog
 
-### Dec 12, 2026
-* Initial release!
+### Dec 16, 2026
+`dev` **V0.1.0**
+* Added many things, striving to be closer to Static Grove.
 
 <details>
 <summary>Older Updates</summary>
 
-* Previous patch notes will go here.
+### Dec 12, 2026
+* Initial release!
 
 </details>

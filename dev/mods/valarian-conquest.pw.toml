@@ -1,0 +1,13 @@
+name = "Valarian Conquest"
+filename = "valarian_conquest-4.2.2-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FTLgMXgq/versions/IVZVWWRO/valarian_conquest-4.2.2-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "224f22b350b4dc2b0db5cdad8813ea0c0264e0ef792990895f905ca1826bfc8b5c8c5f9eb13504656c75a7b3818a23769d889cc40ed12e287c8cbcd4efccd0d4"
+
+[update]
+[update.modrinth]
+mod-id = "FTLgMXgq"
+version = "IVZVWWRO"

@@ -1,0 +1,13 @@
+name = "Create: Steam 'n' Rails"
+filename = "Steam_Rails-1.7.4-beta+forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZzjhlDgM/versions/1rO7LsFK/Steam_Rails-1.7.4-beta%2Bforge-mc1.20.1.jar"
+hash-format = "sha512"
+hash = "72524b279c9ca42f338864c15d4d1ddd0cb1dddb67487ba5b26afd9b0692a42e84ef074887441135a4167346ae98fdcde7ae5f17fc047f5f23b4fb3fcecd3e44"
+
+[update]
+[update.modrinth]
+mod-id = "ZzjhlDgM"
+version = "1rO7LsFK"

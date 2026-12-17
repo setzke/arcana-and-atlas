@@ -1,0 +1,13 @@
+name = "Critters and Companions"
+filename = "crittersandcompanions-forge-1.20.1-2.7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/fGklnhZz/crittersandcompanions-forge-1.20.1-2.7.2.jar"
+hash-format = "sha512"
+hash = "864204e07a07e501ef75de7fb3f8054c08920ba39fd3088b0f906fa266e43fb3a64b6671c530fc2c1c1118de74b62496ec691b16b3d07c2bb6a816cf8487b00e"
+
+[update]
+[update.modrinth]
+mod-id = "Yd4wb5wZ"
+version = "fGklnhZz"

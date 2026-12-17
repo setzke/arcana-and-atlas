@@ -10,8 +10,8 @@
   },
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
-  "name": "Arcana & Atlas (DEV)",
+  "name": "Static Grove (DEV)",
   "overrides": "overrides",
   "files": [],
-  "image": "profileImage/PACK_ICON.png"
+  "image": "profileImage/static-grove-dev.png"
 }

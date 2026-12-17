@@ -1,11 +1,11 @@
 name = "Arcana & Atlas"
-version = "0.0.0"
+version = "0.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1b25cff93a0709ba68b907fccdd4d4e92cf77ff20a92cf141d9ce6ad927fbd60"
+hash = "684d8b787ad3a49b4d7aa6bef77f200ffc9e860b33f5570b1d6ffa78dffd9312"
 
 [versions]
 forge = "47.4.28"

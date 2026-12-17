@@ -1,0 +1,13 @@
+name = "Selfexpression"
+filename = "selfexpression-2.22a-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yv3OK08E/versions/t1IdM5fJ/selfexpression-2.22a-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "6b0be45183919136ff6993754218441b4b01fca8730be10fa6b9387cf904638d1a919da37502465230217649ece4d414d419ffa513a71838f3c3ba53b95781ef"
+
+[update]
+[update.modrinth]
+mod-id = "yv3OK08E"
+version = "t1IdM5fJ"

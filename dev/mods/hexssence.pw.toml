@@ -1,0 +1,13 @@
+name = "Hexssence"
+filename = "hexssence-forge-0.1.3+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/msQM9OZX/versions/HkHjv3Tr/hexssence-forge-0.1.3%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "bdbd3956f04f32cb1269bb600703374b90bf2b4530027d1d458a1f672a8385c7df79307a12dcbed3c48ce69f82d323f428ccd80b3205adb1a903624e6a60d16c"
+
+[update]
+[update.modrinth]
+mod-id = "msQM9OZX"
+version = "HkHjv3Tr"

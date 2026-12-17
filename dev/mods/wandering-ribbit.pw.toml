@@ -1,0 +1,13 @@
+name = "Wandering Ribbit"
+filename = "wandering_ribbit-1.20.1-forge-4.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qYSYk2ef/versions/tg8ZJSHj/wandering_ribbit-1.20.1-forge-4.1.0.jar"
+hash-format = "sha512"
+hash = "a8a6e60121c0d3935f9d7a49e03ff8bbf66c5ff36e1b251ee1ced9c4e5a02636d6e36a348a9aa4bb8849adc98889da753086736baebda25534f342d977e3e106"
+
+[update]
+[update.modrinth]
+mod-id = "qYSYk2ef"
+version = "tg8ZJSHj"

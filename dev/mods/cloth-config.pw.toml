@@ -1,13 +1,13 @@
-name = "Cloth Config API"
+name = "Cloth Config API (Fabric/Forge/NeoForge)"
 filename = "cloth-config-11.1.165-forge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9s6osm5g/versions/XDxq18VI/cloth-config-11.1.165-forge.jar"
-hash-format = "sha512"
-hash = "63b799f6a435851c623caabc9d5209716a81151e7f2f06ff5947dce7e74ffad9da9cf952c9256c23ec4e15e29dbd7d982cb0c8367b1e8ef319aeee496126ff9d"
+hash-format = "sha1"
+hash = "9649282f21d2c8c5a9b7be819b42a68f16fb4194"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "9s6osm5g"
-version = "XDxq18VI"
+[update.curseforge]
+file-id = 10271108
+project-id = 348521

@@ -1,0 +1,13 @@
+name = "Spawn"
+filename = "spawn-4.0.8-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rex9wwpz/versions/Iw5SeMQX/spawn-4.0.8-1.20.1.jar"
+hash-format = "sha512"
+hash = "94ae4472e508983d6baf53233d8d6ffe6293f6f2d38b803233f8b5109c276d4232b71b1aa6e203acdf8de8cbe172ad3a139f7a447a827eeee7da1c3069ce202a"
+
+[update]
+[update.modrinth]
+mod-id = "rex9wwpz"
+version = "Iw5SeMQX"
