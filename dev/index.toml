@@ -245,11 +245,6 @@ hash = "d8480ee1f6ae58fa389e502108bcde4936ca326d6dc2f1608b9af9ac141cb35a"
 metafile = true
 
 [[files]]
-file = "mods/connector.pw.toml"
-hash = "28ec0fe825391261f68b2de4f7719f29dbc7b8c5a02876e6acfde975375cf3f4"
-metafile = true
-
-[[files]]
 file = "mods/continuity.pw.toml"
 hash = "0ae05b496f582f03894fb79df446c32fb4358e12114850e5227901243f4c53f7"
 metafile = true
